@@ -17,6 +17,7 @@ Anvil.addRecipe(IIngredient input, IIngredient output, int tier, String... rules
 `
 
 ### Example:
+
 `
 import mods.TinkersForging.Anvil;
 
