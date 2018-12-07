@@ -19,7 +19,7 @@ This mod has explicit compatibility with Tinker's Construct. It is intended to b
 ### Craft Tweaker
 
 * Integration for adding and removing recipes, and also adding heat capabilities to items
-* See [Craft Tweaker Integration](/Craft-Tweaker-Integration)
+* See [Craft Tweaker Integration](../wiki/Craft-Tweaker-Integration)
 
 ### Patchouli
 
