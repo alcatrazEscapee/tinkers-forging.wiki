@@ -16,6 +16,11 @@ This mod has explicit compatibility with Tinker's Construct. It is intended to b
 
 * JEI Integration for the Tinker's Anvil recipe viewing
 
+### Craft Tweaker
+
+* Integration for adding and removing recipes, and also adding heat capabilities to items
+* See [Craft Tweaker Integration](../Craft-Tweaker-Integration)
+
 ### Patchouli
 
 * Tinker's Forging has a dynamically generated guide book, which will automatically be present if Patchouli is installed.
