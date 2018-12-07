@@ -18,10 +18,10 @@ Anvil.addRecipe(IIngredient input, IIngredient output, int tier, String... rules
 
 ### Example:
 
+```
+import mods.TinkersForging.Anvil;
 
-`import mods.TinkersForging.Anvil;`
-
-`Anvil.addItemHeat(<minecraft:cobblestone>, 300, 1400);`
-`Anvil.addRecipe(<minecraft:cobblestone>, <minecraft:stone>, 2, "hit_any", "draw_second_last", "punch_last");`
-`Anvil.removeRecipe(<minecraft:iron_chestplate>);`
-
+Anvil.addItemHeat(<minecraft:cobblestone>, 300, 1400);
+Anvil.addRecipe(<minecraft:cobblestone>, <minecraft:stone>, 2, "hit_any", "draw_second_last", "punch_last");
+Anvil.removeRecipe(<minecraft:iron_chestplate>);
+```
