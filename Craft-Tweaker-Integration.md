@@ -16,6 +16,12 @@ Rule names are `snake_case`. They can be any combination of a rule type (`hit`, 
 Anvil.addRecipe(IIngredient input, IIngredient output, int tier, String... rules);
 `
 
+To remove a recipe, you simply need to specify the output item. It must be an ItemStack, not an ore dictionary entry or similar.
+
+`
+Anvil.removeRecipe(IItemStack output);
+`
+
 ### Example:
 
 ```
