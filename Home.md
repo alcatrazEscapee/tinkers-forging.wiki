@@ -1,3 +1,5 @@
+# Tinker's Forging
+
 A mod that adds TFC Style Forging to 1.12+
 
 Author: AlcatrazEscapee
