@@ -1,4 +1,4 @@
-# Tinker's Forging
+![Tinker's Forging Banner Image](https://github.com/alcatrazEscapee/tinkers-forging/blob/1.12/src/main/resources/assets/banner.png?raw=true)
 
 A mod that adds TFC Style Forging to 1.12+
 
