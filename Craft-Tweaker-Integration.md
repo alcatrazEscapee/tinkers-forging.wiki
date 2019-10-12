@@ -10,7 +10,7 @@ Anvil.addItemHeat(IIngredient stack, float workingTemperature, float meltingTemp
 
 Adding a recipe to the anvil requires two additional parameters: the tier level and the rule names. The tier is the minimum tier of anvil required for the recipe to work - this is still required even if you have `respectTiers = false` in the config.
 
-Rule names are `snake_case`. They can be any combination of a rule type (`hit`, 'draw', `bend`, `punch`, `shrink`, `upset`) and a ordering (`any`, `not_last`, `last`, `second_last`, `third_last`). There must be at least one rule, and no more than three.
+Rule names are `snake_case`. They can be any combination of a rule type (`hit`, `draw`, `bend`, `punch`, `shrink`, `upset`) and a ordering (`any`, `not_last`, `last`, `second_last`, `third_last`). There must be at least one rule, and no more than three.
 
 `
 Anvil.addRecipe(IIngredient input, IIngredient output, int tier, String... rules);
